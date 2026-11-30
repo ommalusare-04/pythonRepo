@@ -2,9 +2,9 @@ import threading
 import time
 
 def display(num):
-    print("Thread", num, "started")
+    print(f"Thread {num}started")
     time.sleep(2)
-    print("Thread", num, "completed")
+    print(f"Thread {num} completed")
 
 threads = []
 
