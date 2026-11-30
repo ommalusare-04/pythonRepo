@@ -1,17 +1,30 @@
+#Types of Data Members Demo
 class Student:
-    def __init__(self,name,rollno,marks):
-        self.name=name
-        self.rollno=rollno
 
-        self.__marks=marks
+    # Class member
+    college = "ABC College"
 
-    college_name="ABC College"
+    def __init__(self, name, roll_no, marks):
+        # Instance members
+        self.name = name
+        self.roll_no = roll_no
 
-    def student_details(self):
-        print(f"Student name:{self.name}")
-        print(f"Student Roll No::{self.name}")
-        print(f"Colleng name:{Student.college_name}")
-        print(f"MArks:{self.__marks}")
+        # Private data member
+        self.__marks = marks
 
-s1=Student("Om",16,78)
-s1.student_details()
+    def display(self):
+        print("Name:", self.name)
+        print("Roll Number:", self.roll_no)
+        print("College:", Student.college)
+        print("Marks:", self.__marks)
+
+
+# Creating objects (instances)
+s1 = Student("Rahul", 101, 85)
+s2 = Student("Priya", 102, 90)
+
+# Displaying student details
+s1.display()
+print()
+
+s2.display()
